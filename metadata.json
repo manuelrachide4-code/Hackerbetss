@@ -1,0 +1,6 @@
+{
+  "name": "AeroSignal — Painel de Bots Aviator, JetX e Navigator",
+  "description": "Painel interativo com bots Aviator, JetX e Navigator para geração de horários aleatórios em horas, minutos e segundos (HH:MM:SS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
